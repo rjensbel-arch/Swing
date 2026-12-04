@@ -2,7 +2,7 @@
 local whitelist = {
     ["dikoalamngani68"] = true,
     ["Joselyn_ups"] = true,
-    [""] = true,
+    ["iloveerich10"] = true,
     [""] = true,
     [""] = true,
     [""] = true
