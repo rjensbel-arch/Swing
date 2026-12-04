@@ -1,7 +1,7 @@
 -- WHITELIST POR NOMBRE DE USUARIO
 local whitelist = {
     ["dikoalamngani68"] = true,
-    [""] = true,
+    ["Joselyn_ups"] = true,
     [""] = true,
     [""] = true,
     [""] = true,
